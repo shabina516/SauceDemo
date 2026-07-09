@@ -1,0 +1,21 @@
+{
+  "name": "amazon-automation-suite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.61.1",
+    "playwright": "^1.61.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
